@@ -1,12 +1,12 @@
-/* Gemeinsames Aussehen für alle Seiten */
 body {
+  background-color: black;
   font-family: system-ui, sans-serif;
   margin: 0;
   line-height: 1.5;
-  color: #222;
+  color: #ffffff;
 }
 header {
-  background: #2f5bea;
+  background: #000000;
   color: white;
   padding: 16px;
 }
@@ -23,4 +23,18 @@ footer {
   text-align: center;
   color: #666;
   padding: 16px;
+}
+.menu-button {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 20px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.menu-button span {
+  display: block;
+  width: 17px;
+  height: 2px;
+  background-color: white;
 }
